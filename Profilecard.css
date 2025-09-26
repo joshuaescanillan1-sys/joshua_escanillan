@@ -1,0 +1,91 @@
+/* joshua */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.profile-card {
+  background-color: #ffffff;
+  width: 400px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.profile-picture {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 2in;
+  height: 2in;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+}
+
+.profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-info {
+  margin-top: 2.5in; /* Leave space for image */
+}
+
+.profile-info h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  margin: 6px 0;
+}
+
+
+/* alex */
+.profile {
+  background-color: #ffffff;
+  width: 400px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.picture {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 2in;
+  height: 2in;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+}
+
+.picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.picture-info {
+  margin-top: 2.5in; /* Leave space for image */
+}
+
+.picture-info h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.picture-info p {
+  margin: 6px 0;
+}
